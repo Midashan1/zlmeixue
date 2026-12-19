@@ -1,6 +1,6 @@
 # 质量背锅侠&质量美学文章库 · AI 可读版
 
-> 两个公众号（我是质量背锅侠、质量美学）共 527 篇文章的完整索引。每篇文章是 PPT 截图型图文，正文无文字节点；本索引提供标题、发布日期、合集与公众号原文链接。已 OCR 出文字的 479 篇见 full/ 目录。数据每天 09:00 自动更新。
+> 两个公众号（我是质量背锅侠、质量美学）共 550 篇文章的完整索引。每篇文章是 PPT 截图型图文，正文无文字节点；本索引提供标题、发布日期、合集与公众号原文链接。已 OCR 出文字的 503 篇见 full/ 目录。数据每天 09:00 自动更新。
 
 ## 说明
 
@@ -9,8 +9,9 @@
 
 ## 质量美学
 
-### 生产计划部总结（14 篇）
+### 生产计划部总结（15 篇）
 
+- [精选 计划物流部长/经理2026年度述职及2027年工作规划PPT，45页可编辑](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494787&idx=1&sn=6904e530a9ff5859b8f5b6336e8c21a1&chksm=ffd68362c8a10a7427a0580aff84b8bec34df7591b9bfc9754448b4755e1aa1067569933577f) — 2026-12-14
 - [40页生产计划PMC部长2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494186&idx=1&sn=cae3605f65b0bdd85b436fd4bad7ed00&chksm=ffd685cbc8a10cdd1fe2fb3c36972f71ccbbd37c5f41d483d8126b7343e9da4a52666361d00f) — 2026-12-03
 - [40页生产计划专员（PMC）2026年工作述职PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493848&idx=1&sn=b87ba0522a083b76b6fcce2a3073592d&chksm=ffd68739c8a10e2fc21d38be48c48641be2c222d23ba77ce050bc7883fcf8badcf8bbec2be07) — 2026-11-25
 - [生产计划部长2026年工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493414&idx=1&sn=e78cd92cc255e8d350ffddd728ec296d&chksm=ffd688c7c8a101d13401a3813ef94f499d8542610fa28717bfec8fd5da8f9034581f8600a9b7) — 2026-11-11
@@ -26,8 +27,10 @@
 - [生产计划部月度工作总结PPT报告，生产管理人员值得收藏！](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247487025&idx=1&sn=57de43f527b11f16dba72039ad54d18a&chksm=ffd561d0c8a2e8c6e6e35ac4177aff1ae206a8326df73178477c4c224f02917ba7f51813b16d) — 2026-03-19
 - [PMC 2025年工作总结与26年工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485571&idx=1&sn=069f0b961591728f27879a560755f114&chksm=ffd56762c8a2ee7493cabb63b0e192d99cde05f2678793b122fcaf5246289d7ffdafade57026) — 2026-01-20
 
-### 设备部总结（28 篇）
+### 设备部总结（30 篇）
 
+- [用40页PPT详解设备工程师2026年工作总结及明年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495152&idx=1&sn=e64558f195fb4c94ea56971f87224e1a&chksm=ffd68211c8a10b073c0a2386cdd3d0540949eb7c9df47fb5c811e590269a1fe7c4669a16e276) — 2026-12-19
+- [精选 用50页PPT讲清设备部长2026年度工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494952&idx=1&sn=b7ba25aa588e935abe74e8758982e394&chksm=ffd682c9c8a10bdf2bce848fef49f8d6ea365e1388efb664f4f76a1f59c31cdbd6da5644733f) — 2026-12-16
 - [用45页PPT讲清设备管理总监2026年终述职及规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494719&idx=1&sn=5bd877781bf1ca644c26791e295ab050&chksm=ffd683dec8a10ac830c342017f3fd0ea57caa1b86a40e30d57aaf144496712e04652c69a8806) — 2026-12-13
 - [精选 45页设备部长2026年度述职及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494607&idx=1&sn=fc21c7cda5e212936bc04c4f59f16d90&chksm=ffd6842ec8a10d38541d693478f81c37170e3dec33602f068a04fd8b975721af4c8447c66861) — 2026-12-10
 - [精选 45页设备工艺部长2026年度工作述职PPT报告——高端商务风格](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494319&idx=1&sn=0d210ae5d1c8f2092b5d132d9be2cabe&chksm=ffd6854ec8a10c58625e85b0a181ba2108f7ed9c5c37c65eb029e552035f220cd0b8e93dc3df) — 2026-12-05
@@ -77,8 +80,11 @@
 - [制造业运营总监一季度工作总结及规划报告PPT，推荐收藏！](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247487779&idx=1&sn=dc920b84512988a7ae90bbdda334f0ec&chksm=ffd57ec2c8a2f7d4bfb57fa062a39a1572f9efe8e9bcc7121af609f60bfb70243e851064cad4) — 2026-04-16
 - [工厂运营管理部2025年总结及26年战略规划PPT（适用于总经理、副总）](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247486090&idx=1&sn=2758b14c92e2f64a962fc0b6bd44f375&chksm=ffd5656bc8a2ec7d2bed1e89c2f0cd5add6778e3ba53d050d9b168cce5424bfd161f2f079463) — 2026-02-10
 
-### 质量部总结（48 篇）
+### 质量部总结（51 篇）
 
+- [精选 用50页PPT讲清质量管理部经理2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495085&idx=1&sn=e8789581b3fb7507e02cac6eec96eeae&chksm=ffd6824cc8a10b5a061a2e148ff2ffe937a72bd25d72c1947326f3add99b34bd4148602349da) — 2026-12-18
+- [精选 用60页PPT拆解质量管理总监/部长2026年度工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494896&idx=1&sn=209644c6963888dcda1c9efddfa7d577&chksm=ffd68311c8a10a0708ac87c41889912a814bd071e3348a977624fefe93f20a1230f8fd193e0f) — 2026-12-15
+- [精选 用50页PPT拆解集团公司三级质量管控体系建设方案](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494855&idx=1&sn=c3cdbd9b9a1f19f1755ff1d6f67b5ce5&chksm=ffd68326c8a10a3040a6e675fe5f9538cca73e2f1b01a9d893e7756fea1f972d0eee6641b415) — 2026-12-15
 - [精选 50页集团质量管理中心2027年十大战略规划汇报PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494661&idx=1&sn=f9e42cd12b852b861d97926beb2288da&chksm=ffd683e4c8a10af27db8fe71a6fdf5068b4ba9f530922bd5610643b8441d24684f0571e417d3) — 2026-12-11
 - [35页成品质量经理/主管2026年工作总结及规划PPT，图表支持数据编辑](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493688&idx=1&sn=d5d65f7d71badedee6dfd05d53b3395f&chksm=ffd687d9c8a10ecff573b3cac050f8213a6ee9dcdeae1679a17db8858ce93ff32811f5e5e33f) — 2026-11-19
 - [40页客户质量经理2026年工作总结及规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493649&idx=1&sn=ff1b8332c622c3f53e9fcd83c99ee27b&chksm=ffd687f0c8a10ee6a22e7615f4610550a74ed175410d8a535eae2f6fdd352226bfd61c90d0b5) — 2026-11-18
@@ -128,8 +134,9 @@
 - [供应商质量管理工程师（SQE）2025年终总结与2026年展望](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485390&idx=1&sn=0e7b41e9b0e0388045159856fa28836c&chksm=ffd5682fc8a2e13958fe050c0282ecbc3787f24ee34a17c91bb522013ca9459d7b36da6e7906) — 2026-01-12
 - [2025年供应商质量管理部门年终总结PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485171&idx=1&sn=d06c4ee6b8cec8a7ce8ed300fcbacbb7&chksm=ffd56912c8a2e004cb620d23fe7bcce415993098d7904adee64e45e7b8767091a560c7ec197f) — 2025-12-23
 
-### 工艺部总结（23 篇）
+### 工艺部总结（24 篇）
 
+- [精选 用50页PPT讲清工艺部长2026年度工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494954&idx=1&sn=b1c899b1fdeb940e70959e6ca4ccf25a&chksm=ffd682cbc8a10bdd300df062e11896c925ec0052aa84ec11f0dd3a8264bb5427912973754a95) — 2026-12-16
 - [45页精益制造总监2026年工作述职PPT报告及规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494546&idx=1&sn=878b69645cfa63ce185b8d54d8848dbd&chksm=ffd68473c8a10d657afa6a91f714e14443bd59ba134392f6095a84efad0d1566403f4106b50c) — 2026-12-09
 - [40页工艺工程部2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494410&idx=1&sn=65b4ac3708f9a5104b659cf8def5fe15&chksm=ffd684ebc8a10dfd00897c9a6c34a7e4a472cece82ae93552c3d157fcde92ded5a5532caea8c) — 2026-12-07
 - [40页工艺部长2026年工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494124&idx=1&sn=bda3b1cc8260edd7e10b98f1e8cdc57d&chksm=ffd6860dc8a10f1b3f1cbcd0a9010a8d6cc1ffd2c68036dd88a5abdc37e9366b52425543086d) — 2026-12-02
@@ -154,8 +161,10 @@
 - [工艺工程部2025年工作总结及26年战略规划PPT（超详细版本）](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247486056&idx=1&sn=1b1f40c0ea8ce442d5f528cd5a0d9571&chksm=ffd56589c8a2ec9f19f058b3a3f5fab2d453b6c81b56d74564478d52e8dae0696a592940a7e6) — 2026-02-09
 - [工艺经理2025年工作总结及2026年工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485414&idx=1&sn=71ed80c69733c69fd4a09f7facd3c0b7&chksm=ffd56807c8a2e111857d867f0271c109023e8b720fe6ed5a3e9543efec776c32069815bee1d4) — 2026-01-13
 
-### 生产部总结（21 篇）
+### 生产部总结（23 篇）
 
+- [精选 用50页PPT讲清生产部经理2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495088&idx=1&sn=41b6aeedee12419e1ea2afcd1746e452&chksm=ffd68251c8a10b479e13797ceca4826615e250db6ed442621bd33c949836a2ebdb2b3469d56a) — 2026-12-18
+- [精选 生产部长/经理2026年度述职与2027年工作规划PPT，50页可编辑](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494786&idx=1&sn=0819f0005183b724b94a9fc0bc152596&chksm=ffd68363c8a10a7518ccfe3c9fa86ea6ff12a3c8b528cccd1d3abb1eb726a7d27ef922e1dc04) — 2026-12-14
 - [40页生产部长2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494479&idx=1&sn=dc5fc04ed3a2dd76e68032de2c64a42b&chksm=ffd684aec8a10db8f2a00dc3f424f42e6d2cd7dd505d5014e670e4f645d1957491f8546468bd) — 2026-12-08
 - [40页钣金车间生产部长2026年度述职总结PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494281&idx=1&sn=c6433529f1c907a54ea0f81a144c13c0&chksm=ffd68568c8a10c7ebd972b23e4fe4c0746e02ba3b868174f77ae75e2a8001d5efca5d76a5c38) — 2026-12-05
 - [40页生产部经理2026年工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494247&idx=1&sn=57d9623c60edcafddc787663789771e8&chksm=ffd68586c8a10c900adc90ea874c1c1ce65a4f31c2e44da905e222db52309a579fe9d28ff44d) — 2026-12-04
@@ -250,8 +259,9 @@
 - [华为质量回溯培训资料分享（PPT）：八步讲清质量回溯](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247483721&idx=1&sn=10d8221a45ede5eb5681943fb94cf03f&chksm=ffd56ea8c8a2e7beb50b14a3edecdde1b5e87047b671a9ba2690503c7ac22eaf089602a5d559) — 2025-09-18
 - [华为质量管理意识与体系培训PPT分享](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247483677&idx=1&sn=1d79b8a582bddf5709687e1e9da9602a&chksm=ffd56efcc8a2e7eaef03f641dd9c0e4c536d79c6352a491a8ab605430cb3c9c86cf7c5d72f32) — 2025-09-17
 
-### 销售部总结（28 篇）
+### 销售部总结（29 篇）
 
+- [精选 用50页PPT讲清销售部长2026年的工作总结及2027年工作规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495019&idx=1&sn=ad6e582c64cc1bfb18a53531e4ac91b0&chksm=ffd6828ac8a10b9cecf7d234db2fc7b0654791bf62b651608b68e9bec305e6b8900e76d38879) — 2026-12-17
 - [45页 市场营销部总监2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494628&idx=1&sn=33c835f9c6b4b65768676c8c3b6bc66d&chksm=ffd68405c8a10d13966dd6224f32b8f6d7d369fa38b38c67fd426f25083b12431d3b8235238a) — 2026-12-11
 - [精选｜40页《销售部》2026年终总结暨2027年规划PPT，一键替换数据](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493120&idx=1&sn=8fb730ec54efa67df6276c3fabf59a15&chksm=ffd689e1c8a100f760400f231cc8feb5292991c180b181ba2d5bff4e5bec722524064dadd334) — 2026-11-03
 - [销售部8月工作总结及规划PPT报告模板-简约商务风](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247491672&idx=1&sn=b76ef07937085cf44d0fb5cfe58a58c8&chksm=ffd68fb9c8a106afe93c4c4c6e8a25b77572a77f6c8b92216ab9520544d63bd00fa519479908) — 2026-09-11
@@ -281,8 +291,9 @@
 - [销售部2025年工作总结与26年战略规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485751&idx=1&sn=3cf3228fbec01f270e013bf72ddb9c04&chksm=ffd566d6c8a2efc059216317d499c980e77853ab74abac5f3c7c99db692fbb36fa748fc9f488) — 2026-01-26
 - [市场部2025年工作总结与2026年战略规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485748&idx=1&sn=5f6b80c2f100eb160b2efc70ef3dfc10&chksm=ffd566d5c8a2efc3950ee3b26fcce4c8a661448e8aabfb0b00dc5ec8a266e426194a863cb28b) — 2026-01-26
 
-### 研发技术部总结（8 篇）
+### 研发技术部总结（9 篇）
 
+- [精选 用50页PPT讲清研发技术部长2026年的工作总结及2027年工作规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495018&idx=1&sn=50afe740fc008414e76ede975b606f6c&chksm=ffd6828bc8a10b9ded1db9f6cdc1a987b9e028fd41b5368e41c5947d9aab2575c9e533f5423a) — 2026-12-17
 - [技术部2026年年终总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247492754&idx=1&sn=10cd357f3721e19099924c47e1d9733d&chksm=ffd68b73c8a10265817c24fddaf8af87757540bc0b626fcad44ca441adbf91a0b291daf03b52) — 2026-10-22
 - [研发技术部半年度工作总结PPT报告，用数据深入剖析工作亮点及痛点](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247489769&idx=1&sn=d974d8e936a1456dd9994028c0dc4931&chksm=ffd57708c8a2fe1e7d889827567411e268c1b49d60b254c5e4c9ddb30ed554f809f681e00026) — 2026-07-18
 - [技术部6月份工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247489406&idx=2&sn=da5ee01e9a789e89cd9f37d9b70efc0e&chksm=ffd5789fc8a2f189658e08e2b6fec096a10761bf9510474255979b239da4d7a9cd3cecd3d7dc) — 2026-07-06
@@ -292,8 +303,9 @@
 - [技术研发部2025年总结与26年六大规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485900&idx=1&sn=631463356e5ff9375999e56e7a19d5d3&chksm=ffd5662dc8a2ef3b9e3604498ef944f31a3f6e8c3beaa26e8cb691284c73bea2831d58288a61) — 2026-01-31
 - [技术研发部2025年工作总结及2026年工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247485599&idx=1&sn=ee464dd7e88f1571a758a89d7e5a9654&chksm=ffd5677ec8a2ee68f3ee04e6aadcb37fc7445a7cd89bb86634e75c145e5ca4679e5c38cbf872) — 2026-01-21
 
-### 采购部总结（11 篇）
+### 采购部总结（12 篇）
 
+- [精选 用50页PPT详解采购经理2026年度工作总结及明年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495153&idx=1&sn=f5911ddb102236ef624a003e72fe1ab0&chksm=ffd68210c8a10b06745435d2088284b817234655d7c60f3e5a073b6494882ff870da37da3008) — 2026-12-19
 - [40页采购部长2026年年终工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494609&idx=1&sn=348195cce0909ec0cb258644b1f666f1&chksm=ffd68430c8a10d2613ba28b0e7d0133edda4c2454793f93d14195f54b54e0f23acf981a0484e) — 2026-12-10
 - [40页采购部长2026年工作总结述职PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247493909&idx=1&sn=432dc9a1837bd2131cf67df559b505ff&chksm=ffd686f4c8a10fe24e44734c4c9315a2a2dc2a25a559f46e72595835fce653cfafe0207ec70d) — 2026-11-27
 - [采购部经理三季度工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247492309&idx=2&sn=7eaf508e2d5d317cd864a7421fdb672b&chksm=ffd68d34c8a1042241804ba312a63d31792a001788aec3c4284c6a8afabb3e1f20bac428a38c) — 2026-10-07
@@ -415,8 +427,13 @@
 - [质量意识培训PPT，体系工程师快拿去为质量月做准备吧](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247484482&idx=1&sn=3428b18d0142b80627c2cc5fe2b60096&chksm=969b91daa1ec18cc6491e315300ef2a4013c8cc92579f2c565e42f79ee0b4f62fc05185220ad) — 2025-08-18
 - [质量管理系统解析：4个等级、7大原则、10个基本思维方式、12个步骤、15个基本原理](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247483790&idx=1&sn=4ef313f7ac87e1d07dc4e08210ab3074&chksm=969b9416a1ec1d003297f20508b748b8c2660492618df49b9e92e060f3dc7ba7a7cef8f5b6c0) — 2025-07-30
 
-### 质量部总结（64 篇）
+### 质量部总结（69 篇）
 
+- [用45页PPT详解客户服务总监2026年度述职与规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497494&idx=1&sn=c44eb8355698d6f8879821646beb4ffc&chksm=9698628ea1efeb9835b94da6e811005d68e8337e7bb3eee8cd4eaebb52e9c4184df92c552da8) — 2026-12-19
+- [精选PPT 集团客户质量卓越战略：治理架构、核心流程、KPI与三年实施路线图](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497454&idx=1&sn=3785e7cfeca1b66031bba0b7c6230c59&chksm=96986376a1efea601114179b4188bfc10771a0d8f8c4eb7db942a87e411afc88225264291e96) — 2026-12-19
+- [用40页PPT讲清质量部经理2026年的工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497253&idx=1&sn=e43ae42dc3e67a3a905a52b7953a9102&chksm=969863bda1efeaabb64d2421919d4499cd5b22d5bf6f544787764fc4ef1133f6ee5aa1660156) — 2026-12-16
+- [用40页PPT讲清一位过程质量经理 2026年度工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497150&idx=1&sn=74dced482d0da8ce7d6d4fea2cad9f80&chksm=96986026a1efe930ce8db664a0488f0533413422d3be2ad817168383a9dc80d2692566a1cf10) — 2026-12-14
+- [用40页PPT讲清一位成品质量管理工程师 2026年度工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497121&idx=1&sn=b67a4f4de599bde4861d3ca59db6fb13&chksm=96986039a1efe92f89d6b7431f5b2b62559e85a636d8073f3b0d32cea49d23f8bc57fd0edf96) — 2026-12-14
 - [体系质量工程师2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497062&idx=1&sn=f413bd3fe59492531bd916630aabb181&chksm=969860fea1efe9e84f8289b7486ed41b23135e64d418da785dade14ed0f177d7505e91d9da0f) — 2026-12-12
 - [客户质量工程师CQE 2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497054&idx=1&sn=7024bd644de5f284b3e9cae90abafa56&chksm=969860c6a1efe9d0f63260916d698a0a47b865c61f88fc9cb098b004c76eeb148c507e0bbc05) — 2026-12-12
 - [用40页PPT讲清质量经理2026年工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497038&idx=1&sn=bc4e1ddb3ba4a9ff1a3e74ca25831943&chksm=969860d6a1efe9c0fbe94827f63d3d54299c2e74aa687a8c5428278a97c1dd73a81e1331122f) — 2026-12-11
@@ -482,8 +499,10 @@
 - [质量经理2025年的背锅总结及2026年工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247487792&idx=1&sn=c7375f7d3a18a34522bf9561e6498cc7&chksm=969b84a8a1ec0dbe722cd53eacfb75f5a77a94e6b91cf3eba7e22ea2fc37919559c91083f033) — 2026-01-13
 - [质量部2025年工作总结与2026年工作规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247487747&idx=1&sn=00a8132c1b9d182dd56fa98d94cc8227&chksm=969b849ba1ec0d8dec588199d26969aab0ead4ce99aba0cb70e5dd6209267e975ea99cf41995) — 2026-01-09
 
-### 工艺部总结（20 篇）
+### 工艺部总结（22 篇）
 
+- [精选 用45页PPT帮工艺工程部长讲清2026年工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497215&idx=1&sn=2b9ec07ae050a55199bc9ee4a737e4a6&chksm=96986067a1efe9716644760404b9100be0790aa0b721feee95e50a676c1bc8137115e358df0c) — 2026-12-15
+- [用一份40页的PPT帮总装工艺工程师讲清 2026年的工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497217&idx=1&sn=2c259a048e327d77d4b7f2e5b4585e7f&chksm=96986399a1efea8f33a77714aa93883d1f73eb9eda21f0703c78bc391016e0f7af8c08a27055) — 2026-12-15
 - [40页工艺工程部长2026年度述职及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497028&idx=1&sn=6aac4a35521c88cdd3f512c7fc8f440f&chksm=969860dca1efe9ca51042424112809fd12c8101af4148397d9ca344ff44296cd4bc251b73208) — 2026-12-10
 - [40页工艺工程部长2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496227&idx=1&sn=cbfd61c65445d5a89878243c0e297319&chksm=969867bba1efeead5dcd17610285dcd584be74f65b969fc0ec0bda85ed964c6c8e91ab1e4f17) — 2026-11-20
 - [35页精益制造部（IE）经理2026年工作总结及规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496125&idx=1&sn=8b0e37e17d403b367f4ba705700f34c2&chksm=96986425a1efed33ca3190328c174f9f0d3218cbe9034e747d2620f6b4d88561965769b9ddfc) — 2026-11-17
@@ -505,8 +524,10 @@
 - [工艺部门2025年工作总结暨2026年战略规划PPT，内容丰富、布局精美](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247488379&idx=1&sn=1df4779af2d2d826068603a1e27b32f4&chksm=969b86e3a1ec0ff535c6ee71712e23b96d4f89aa993db3bed11771947ebdb1b59affb371ec4d) — 2026-02-04
 - [工艺部长2025年工作复盘与2026年战略规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247488142&idx=1&sn=ed3f9ea1fe6e069cc7ed8d9682a64def&chksm=969b8716a1ec0e008c23a83933461a0545f095b7f0c07a4a234f2eaf81543898d8569aa9ebbd) — 2026-01-27
 
-### 生产部总结（24 篇）
+### 生产部总结（26 篇）
 
+- [用40页PPT详解生产部经理2026年度述职及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497388&idx=1&sn=b46037d0e55d8db422545b08738aa4e7&chksm=96986334a1efea224105774d6f9b084bd68850d4e2cedd8c7c80b38cc668c0747de17605c6b1) — 2026-12-18
+- [用40页PPT讲清生产部经理2026年的工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497287&idx=1&sn=155c9f65a5609cc8fec659faac737971&chksm=969863dfa1efeac9c6e1752c32c5d8ae359c7759cbf718d11dd1c47d5fb085cda0a9c17ea558) — 2026-12-16
 - [用40页PPT讲清生产车间经理2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497046&idx=1&sn=d9df0c36bd07882a48188354c41a095e&chksm=969860cea1efe9d89b2fcb9bd27b7d142eab94934933e5f71e329e1a97f60377a0ad16c5bc52) — 2026-12-11
 - [生产部长/厂长2026年工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496193&idx=1&sn=d72e9f43774a5c0636aa7d5532f1d9b3&chksm=96986799a1efee8f37372947b872ff02abd041f819a6f3c4ab653d34d5a4598e85b14ceb9556) — 2026-11-19
 - [生产部部长10月份工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247495816&idx=1&sn=9d5140c3f551d092b309b18595b4d014&chksm=96986510a1efec06a47edc959394bb469b3d8b5babd22ba8549b95bc2e1924f68f56c6011a44) — 2026-11-04
@@ -532,8 +553,9 @@
 - [生产总监2025年度总结与2026年度七大战略规划（文末PPT）](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247488175&idx=1&sn=58898bda6dd4b39c7b8922c0110b8151&chksm=969b8737a1ec0e21e90adc5cbb0e3ac1a91dd7d4d3877cd011765f90990cef88046762ad8e6f) — 2026-01-28
 - [破局立新，智造未来：生产部2025年工作总结与2026年战略规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247487768&idx=1&sn=ae1ec24589d3a45d27dd9ee5b45c8770&chksm=969b8480a1ec0d967f0a2b16ee93b66eb2e145bef9a58042e323923a04d6cc045f86a17908e9) — 2026-01-12
 
-### 研发技术总结（14 篇）
+### 研发技术总结（15 篇）
 
+- [用40页PPT详解研发部经理2026年度述职及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497425&idx=1&sn=1441059921a8840cdbe62b7a5c9f05e0&chksm=96986349a1efea5f4dc1580540d545bb2836347f0b157adb59dd8809502e0ad62ad8a2cadb94) — 2026-12-18
 - [40页研发工程部2026年度工作述职PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496888&idx=1&sn=6dffc37376d307e12c0d46f3895c2ee2&chksm=96986120a1efe8366da79775c2ea7fc037bb236272912fd052fab2639c1590256aaa04e90d9e) — 2026-12-08
 - [45页研发技术总监2026年工作述职ppt报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496754&idx=1&sn=af46e063f4b7ff3169091b7d0ecf0152&chksm=969861aaa1efe8bc0257f7a59d08f8a40cde7abe589d430702f1cf3a6a39a515e0c43963035c) — 2026-12-05
 - [40页设计部部长2026年工作总结及规划PPT报告模板](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496656&idx=1&sn=b3e3605fb7f11af7ea97f834974ba60c&chksm=96986648a1efef5ef49d128ac38be8caaede75ae4e3dcdcb0d47d942922d86d5c37b5276f5a8) — 2026-12-03
@@ -549,8 +571,9 @@
 - [研发技术部月度工作总结及规划PPT，内容丰富分析透彻](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247491055&idx=1&sn=ecf620c3d8b947714f592fc04aca9b67&chksm=969b8877a1ec0161336d1ec02b6f58005a05a70cdb6a56043a74fca26320f87aa10bdd195895) — 2026-05-15
 - [技术部长述职报告及工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247488822&idx=1&sn=70c48d352f24432556d066a43417983d&chksm=969b80aea1ec09b874f743ede4f5bb802a58793398d78a5bb14866fd7734c650ead69ac4d1e9) — 2026-03-02
 
-### 运营管理总结（14 篇）
+### 运营管理总结（15 篇）
 
+- [精选 用55页PPT讲清经营管理部长2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497316&idx=1&sn=a3b6a35a2d3c80430eaba3ed4af5cffd&chksm=969863fca1efeaea8f759ad08f905a97c8e0b123e074bf5c1f881a1dcb5535d034419e05a2ce) — 2026-12-17
 - [40页运营管理总监2026年终述职及2027年工作规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497099&idx=1&sn=e8f41587fe2cf599953ca8062e5f7675&chksm=96986013a1efe9058de22f001e93ee6da5dcef8a1e168b1496ca8453459fc038e727fd7806a9) — 2026-12-13
 - [总经理9月份工作总结及规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247495263&idx=1&sn=7d4a4dd5cd0a6d4f85310a29407e1325&chksm=96987bc7a1eff2d190a312cfae179ff25e6287630da70ccb4543e01c15f9672d39fa75585212) — 2026-10-15
 - [总经理三季度工作总结及四季度规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247495066&idx=1&sn=372a331c7d61d70c9b2cf04204cef5d6&chksm=96987802a1eff114af75d2c24397f2a68a2a50a5bcb18918d3da48d6422cb23e09461572e2a5) — 2026-10-08
