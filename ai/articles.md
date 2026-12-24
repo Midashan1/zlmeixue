@@ -1,7 +1,7 @@
 # 质量背锅侠&质量美学文章库 · AI 可读版
 
-共 562 篇文章，来自「我是质量背锅侠」与「质量美学」两个公众号。
-以下含 515 篇已通过 OCR 识别的 PPT 文字全文；`--- 第 N 页 ---` 对应原文 PPT 页码。
+共 566 篇文章，来自「我是质量背锅侠」与「质量美学」两个公众号。
+以下含 519 篇已通过 OCR 识别的 PPT 文字全文；`--- 第 N 页 ---` 对应原文 PPT 页码。
 
 ## 质量美学
 
@@ -61,6 +61,7 @@
 
 ### 运营管理总结
 
+- [用40页PPT详解项目管理部经理2026年工作总结及2027年工作规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495347&idx=1&sn=050dd937bfcd222c7b7aa480cd04c767&chksm=ffd68152c8a10844e2a9a5e6ca5a6f082bb47eb19fd13ca5a696961620293e450634b0400330) — 2026-12-23
 - [精选 用55页PPT讲清2026年度经营工作分析总结及2027年战略规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495265&idx=1&sn=6d36f81f5f2616b5ff7d3ae92df17a08&chksm=ffd68180c8a108968f33191a39dc4264ea2dfd461f9cd0587890be7bbfd6dae15be2b302a4e9) — 2026-12-22
 - [用40页PPT讲清人力资源部长2026年述职汇报及明年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494678&idx=1&sn=78c6f52219de67beef98ee395feda758&chksm=ffd683f7c8a10ae14e6f5ef5c275c1c99cf9d0ead4d52e8cc99bc8d943eb7a8e1c63833f86df) — 2026-12-12
 - [用40页PPT讲清公司2026年经营分析及2027年度经营计划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494677&idx=1&sn=63480aa8ca231b4da574f1d6798323d8&chksm=ffd683f4c8a10ae2f62477cb8ee7add6164c0836746247ce56059f531e6d4db145b7b0c906d7) — 2026-12-12
@@ -164,6 +165,7 @@
 
 ### 生产部总结
 
+- [精选 用50页PPT详解生产制造部长2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495392&idx=1&sn=d93252a0c96b7d06e4cb617f2496360a&chksm=ffd68101c8a108179d984e171e13346e61ae8fd2941bf0df902999b55c4759a98e1a6200c2ff) — 2026-12-24
 - [精选 用50页PPT讲清生产部经理2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495088&idx=1&sn=41b6aeedee12419e1ea2afcd1746e452&chksm=ffd68251c8a10b479e13797ceca4826615e250db6ed442621bd33c949836a2ebdb2b3469d56a) — 2026-12-18
 - [精选 生产部长/经理2026年度述职与2027年工作规划PPT，50页可编辑](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494786&idx=1&sn=0819f0005183b724b94a9fc0bc152596&chksm=ffd68363c8a10a7518ccfe3c9fa86ea6ff12a3c8b528cccd1d3abb1eb726a7d27ef922e1dc04) — 2026-12-14
 - [40页生产部长2026年工作总结及规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494479&idx=1&sn=dc5fc04ed3a2dd76e68032de2c64a42b&chksm=ffd684aec8a10db8f2a00dc3f424f42e6d2cd7dd505d5014e670e4f645d1957491f8546468bd) — 2026-12-08
@@ -432,6 +434,7 @@
 
 ### 质量部总结
 
+- [35页SQE供应商质量管理工程师2026年终工作总结及规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497693&idx=1&sn=2b8c22eb4ed6730a5bdebf8dda734f75&chksm=96986245a1efeb53b9a5989cab01ae6d503592ef8872ee6183258b9f96323e25d107465691cd) — 2026-12-23
 - [精选 用50页PPT详解质量部长2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497669&idx=1&sn=8e704ca878423673f76a6d6b8f2839dc&chksm=9698625da1efeb4bfdbbab63fc79e2eb86841d8458effb429833038f9575cc4eb5c3e2ee29d1) — 2026-12-23
 - [用40页PPT详解客户质量工程师的2026年工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497619&idx=1&sn=0d9d5b103e1860c69afe71220560c739&chksm=9698620ba1efeb1d9cd7a5fb1357bdc666712bba5066fb23215c6988fc5a8cb91ae99f70e242) — 2026-12-22
 - [35页质量工程师晋升主管述职汇报PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497563&idx=1&sn=1f97d8423360394296d01611f317802f&chksm=969862c3a1efebd5843a2987a2a5afc0250e87e5d516c647fd76ad962bfe12067cfa997ee240) — 2026-12-21
@@ -563,6 +566,7 @@
 
 ### 研发技术总结
 
+- [精选 用50页PPT详解研发技术部2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497716&idx=1&sn=28a5dfde7c28990f2bb16df05a52e123&chksm=9698626ca1efeb7a90d92b11e50267ec2239c6fe497ec44fd02a238552868e91fe69fd7e5688) — 2026-12-24
 - [用40页PPT详解研发部经理2026年度述职及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497425&idx=1&sn=1441059921a8840cdbe62b7a5c9f05e0&chksm=96986349a1efea5f4dc1580540d545bb2836347f0b157adb59dd8809502e0ad62ad8a2cadb94) — 2026-12-18
 - [40页研发工程部2026年度工作述职PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496888&idx=1&sn=6dffc37376d307e12c0d46f3895c2ee2&chksm=96986120a1efe8366da79775c2ea7fc037bb236272912fd052fab2639c1590256aaa04e90d9e) — 2026-12-08
 - [45页研发技术总监2026年工作述职ppt报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496754&idx=1&sn=af46e063f4b7ff3169091b7d0ecf0152&chksm=969861aaa1efe8bc0257f7a59d08f8a40cde7abe589d430702f1cf3a6a39a515e0c43963035c) — 2026-12-05
