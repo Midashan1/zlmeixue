@@ -1,7 +1,7 @@
 # 质量背锅侠&质量美学文章库 · AI 可读版
 
-共 574 篇文章，来自「我是质量背锅侠」与「质量美学」两个公众号。
-以下含 527 篇已通过 OCR 识别的 PPT 文字全文；`--- 第 N 页 ---` 对应原文 PPT 页码。
+共 578 篇文章，来自「我是质量背锅侠」与「质量美学」两个公众号。
+以下含 531 篇已通过 OCR 识别的 PPT 文字全文；`--- 第 N 页 ---` 对应原文 PPT 页码。
 
 ## 质量美学
 
@@ -26,6 +26,7 @@
 
 ### 设备部总结
 
+- [精选 用50页PPT详解设备管理部2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495533&idx=1&sn=64e03c42f27f5ca8d190744b13dc8706&chksm=ffd6808cc8a1099ae942cf49e12ed679205bbb5de488c9c9553fec69f3d2005535a9a8a8aac1) — 2026-12-28
 - [35页设备工程师2026年工作总结及2027年规划汇报PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495436&idx=1&sn=13cbdf57935b23c671796e756cd26c51&chksm=ffd680edc8a109fbff61350464f0136f60abac8aa2617365e8577357a7e273a8aaeb0416b3df) — 2026-12-25
 - [用40页PPT详解设备工艺部经理2026年工作总结及2027年工作规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495344&idx=1&sn=e369dc2d8a9b33fa76bb75dc22a6b7c1&chksm=ffd68151c8a108477970a127edabffcb84cde488d4c293a765403b90c98da5f8c939d7772eab) — 2026-12-23
 - [精选 用50页PPT详解设备部经理2026年终总结及明年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495236&idx=1&sn=6f34568014c2e063ab889642e78863c8&chksm=ffd681a5c8a108b33b6eac8882f1fd3f7da902009139505980fd0f0b722e205a746edfc68c72) — 2026-12-21
@@ -62,6 +63,7 @@
 
 ### 运营管理总结
 
+- [精选 60页厂务管理部长2026年工作总结及2027年工作规划PPT](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495485&idx=1&sn=5cf7e38dc8f707e362eadded27651b37&chksm=ffd680dcc8a109ca4e972952bf51a7198ae1b61a0ceb5257947820198a1c9bb50ea6cd1e7fd3) — 2026-12-27
 - [用40页PPT详解项目管理部经理2026年工作总结及2027年工作规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495347&idx=1&sn=050dd937bfcd222c7b7aa480cd04c767&chksm=ffd68152c8a10844e2a9a5e6ca5a6f082bb47eb19fd13ca5a696961620293e450634b0400330) — 2026-12-23
 - [精选 用55页PPT讲清2026年度经营工作分析总结及2027年战略规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247495265&idx=1&sn=6d36f81f5f2616b5ff7d3ae92df17a08&chksm=ffd68180c8a108968f33191a39dc4264ea2dfd461f9cd0587890be7bbfd6dae15be2b302a4e9) — 2026-12-22
 - [用40页PPT讲清人力资源部长2026年述职汇报及明年规划](http://mp.weixin.qq.com/s?__biz=MzYyMjU1NzgzOA==&mid=2247494678&idx=1&sn=78c6f52219de67beef98ee395feda758&chksm=ffd683f7c8a10ae14e6f5ef5c275c1c99cf9d0ead4d52e8cc99bc8d943eb7a8e1c63833f86df) — 2026-12-12
@@ -330,6 +332,7 @@
 
 ### 质量培训
 
+- [40页质量管理理论与七项质量管理原则培训PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497891&idx=1&sn=c5d4671660d184be805e6e8ef96c544e&chksm=96986d3ba1efe42dd32b33b721c2c3ceeb2a936e811807fac5b45b9b11266767dc5597637a61) — 2026-12-28
 - [SQE实战管理课程——新供应商准入审核培训PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497824&idx=1&sn=07d0e31d5c53ea8d4ae53b83fea439fb&chksm=96986df8a1efe4eea9d1610ce17e5b7166683647bab058c2ded16541e77b799fc6bb6ab6ee65) — 2026-12-26
 - [45页供应商质量管理全流程培训PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497591&idx=1&sn=1c7e98844619f776603a8ed7bae1a4ce&chksm=969862efa1efebf95d7eb6be9ca8ab45423eb9186721b9885fdca0080e0b8e4d83d6c35727b0) — 2026-12-21
 - [返工返修管理与二次风险控制培训PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247496780&idx=1&sn=65b16ab5bc6993713f33238bdfee2f86&chksm=969861d4a1efe8c2524f4ca57944867991cfffa4231a359021678067edd27694eb70989c8be9) — 2026-12-07
@@ -593,6 +596,7 @@
 
 ### 运营管理总结
 
+- [精选 用50页PPT讲清运营管理部2026年工作总结及规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497868&idx=1&sn=ed2e944263c0b29cb7993c079ce1dfda&chksm=96986d14a1efe4022186e157732d1607f4f310542ed9a321592ff75030200b9268bb692424f2) — 2026-12-27
 - [精选 用55页PPT讲清经营管理部长2026年工作总结及2027年规划](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497316&idx=1&sn=a3b6a35a2d3c80430eaba3ed4af5cffd&chksm=969863fca1efeaea8f759ad08f905a97c8e0b123e074bf5c1f881a1dcb5535d034419e05a2ce) — 2026-12-17
 - [40页运营管理总监2026年终述职及2027年工作规划PPT报告](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247497099&idx=1&sn=e8f41587fe2cf599953ca8062e5f7675&chksm=96986013a1efe9058de22f001e93ee6da5dcef8a1e168b1496ca8453459fc038e727fd7806a9) — 2026-12-13
 - [总经理9月份工作总结及规划PPT](http://mp.weixin.qq.com/s?__biz=MzE5ODQ5MzQzMQ==&mid=2247495263&idx=1&sn=7d4a4dd5cd0a6d4f85310a29407e1325&chksm=96987bc7a1eff2d190a312cfae179ff25e6287630da70ccb4543e01c15f9672d39fa75585212) — 2026-10-15
